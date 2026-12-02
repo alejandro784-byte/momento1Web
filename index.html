@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parqueadero Alejandro | Control de Turno</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        .card {
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            max-width: 480px;
+            width: 100%;
+            padding: 2rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #0284c7;
+            color: #f0f9ff;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            padding: 0.25rem 0.65rem;
+            border-radius: 999px;
+            margin-bottom: 0.75rem;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            color: #cbd5e1;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 1.25rem;
+        }
+
+        .info-box {
+            background-color: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        .info-box div {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.35rem 0;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .info-box div:last-child {
+            border-bottom: none;
+        }
+
+        .info-box span:first-child {
+            color: #94a3b8;
+        }
+
+        .info-box span:last-child {
+            font-weight: 600;
+            color: #38bdf8;
+        }
+
+        button {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            background-color: #2563eb;
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <span class="badge">Momento 1 · Lógica en Consola</span>
+        <h1>Parqueadero Alejandro</h1>
+        <p>
+            Abre la consola del navegador (<strong>F12</strong> o <strong>Ctrl + Shift + I</strong>) 
+            para visualizar los mensajes de autenticación, cupos y liquidación de tarifas.
+        </p>
+
+        <section class="info-box">
+            <div>
+                <span>Usuario autorizado</span>
+                <span>parqueadero_alejandro</span>
+            </div>
+            <div>
+                <span>Capacidad total</span>
+                <span>40 cupos</span>
+            </div>
+            <div>
+                <span>Tarifa base por hora</span>
+                <span>$4.500</span>
+            </div>
+        </section>
+
+        <button type="button" onclick="ejecutarSistemaParqueadero()">
+            Iniciar / Reiniciar Turno
+        </button>
+    </main>
+
+    <script script type="module" src="app.js"></script>
+</body>
+</html>
