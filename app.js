@@ -24,4 +24,11 @@ function autenticarOperador() {
 
     console.log("Acceso denegado. Se superó el máximo de intentos.");
     return false;
-}
+} 
+
+const calcularCuposDisponibles = (total, ocupados) => total - ocupados;
+
+const calcularTarifaParqueadero = (horas, tarifa) => horas * tarifa;
+
+const calcularTarifaAjustada = (valor, porcentaje, descuento) =>
+    valor + (descuento ? -1 : 1) * (valor * porcentaje / 100);
